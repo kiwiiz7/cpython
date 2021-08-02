@@ -1,3 +1,4 @@
+import lib.session
 import ast
 import asyncio
 import code
